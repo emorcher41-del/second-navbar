@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: black;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.navbar-list li{
+    display: inline;
+}
+.navbar-list a{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+.navbar-list a:hover{
+    background-color: gray;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+}
+.para{
+    color: white;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    padding: 30px;
+    background-color:black;
+    border-top: 5px solid rgb(223, 57, 16);
+    border-radius: 30px;
+
+}
